@@ -4,10 +4,10 @@
 
 [Download Eclipse Kepler Modeling](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2)
 
-### [JUnitExample](JUnitExample) 
+### [JUnit 4 Example](JUnitExample) 
 Let's see how a **JUnit 4** looks like. We have a Utils class with some methods that are tested. (1 hour)
 
-### [StaffBenefits](StaffBenefits)
+### [Staff Benefits](StaffBenefits)
 JUnit exercise and introduction to **control flow automatic visualisation** and **code coverage**. (2.5 hours)
 
 ### [Home Automation System](HomeAutomationSystem)
