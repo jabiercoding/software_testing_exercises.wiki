@@ -8,4 +8,5 @@ Let's see how a JUnit looks like. We have a Utils class with some methods to be 
 * We test normal cases and those that we think that can be problematic (e.g. addition overflow)
 * Test suits (MyTestSuite.java) can group tests
 * Right click a test method, a test java file or a test suite -> Run as... -> JUnit Test
-* In the ReverseTest.java there are some commented lines. Uncomment them to see the effect of the annotations @BeforeClass @AfterClass @After @Before . Those are important when dealing with time or resource consuming tasks (e.g. database connections) that need to be done after or before running the tests
+* In the ReverseTest.java there are some commented lines. Uncomment them to see the effect of the annotations @BeforeClass @AfterClass @After @Before . Those are important when dealing with time or resource consuming tasks (e.g. database connections) that need to be done before or after running the tests
+* JUnit do not impose a way to structure your tests, you can have test classes for each class under test, or one test class for each method or other ways depending on the case
