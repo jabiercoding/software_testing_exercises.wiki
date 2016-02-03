@@ -6,7 +6,7 @@
 
 ## Basics
 ### [JUnitExample](JUnitExample) 
-Let's see how a JUnit looks like. We have a Utils class with some methods that are tested. (1 hour)
+Let's see how a **JUnit 4** looks like. We have a Utils class with some methods that are tested. (1 hour)
 
 ### [StaffBenefits](StaffBenefits)
-JUnit exercise and introduction to code coverage. (2.5 hours)
+JUnit exercise and introduction to **control flow automatic visualisation** and **code coverage**. (2.5 hours)
