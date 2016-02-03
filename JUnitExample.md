@@ -1,4 +1,3 @@
-### JUnitExample
 Import the JUnitExample project in Eclipse and let's see what we have there:
 * _tests_ is a separated source folder, this is a good practice. If we use the same package name we can access and test protected methods
 * @Test is the annotation to be included before the test method. The method can have any name you want
