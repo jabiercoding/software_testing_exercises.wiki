@@ -13,4 +13,7 @@ JUnit exercise and introduction to **control flow automatic visualisation** and 
 ### [Home Automation System](HomeAutomationSystem)
 We have a design and we are going to apply **Test driven development**. (3 hours)
 
+### [Mock Exercises](MockExercises)
+**Mock** exercises.
+
 
