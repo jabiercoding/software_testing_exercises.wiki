@@ -14,6 +14,6 @@ JUnit exercise and introduction to **control flow automatic visualisation** and 
 We have a design and we are going to apply **Test driven development**. (3 hours)
 
 ### [Mock Exercises](MockExercises)
-**Mock** exercises.
+**Mock** exercises. (3 hours)
 
 
