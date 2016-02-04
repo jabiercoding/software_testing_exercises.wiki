@@ -17,4 +17,4 @@ We have a design and we are going to apply **Test driven development**. (3 hours
 Let's see how **mocking** techniques look like. We will use the Mockito library in some prepared examples. (1.5 hour)
 
 ### [Casino Project](CasinoProject)
-An exercise for practicing **mocking** techniques
+An exercise for practicing **mocking** techniques (1 hour)
