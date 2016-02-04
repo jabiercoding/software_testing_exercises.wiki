@@ -1,0 +1,1 @@
+Import the MockitoExample project. Take a look to ClassToBeTested.java, you will see different methods where applying mocking techniques is interesting. The tests using these techniques can be found in MyTestCases.java
