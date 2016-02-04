@@ -1,0 +1,1 @@
+Import the CasinoProject. Add the Mockito library to the classpath. Then try to implement the tests suggested in the tests source folder of the Casino project.
