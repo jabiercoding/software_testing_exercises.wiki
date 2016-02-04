@@ -22,6 +22,6 @@ A room could have one automatic cat feeder. The CatFeeder must have a feed metho
 * Prioritize the Unit tests using a Risk Priority Table for all the requirements. Justify each row and discuss the ranking.
 * Create Unit tests for all the requirements and create a TestSuite. Justify the design decisions of the Tests.
 * Imagine a new functionality of the House then create a specification that could serve as oracle and provide test cases to test it. Add these tests to the Test suite. Explain and justify the test cases.
-* Implement the production code (except the pathToInitialRoom method (optional)) and check that all tests on the Test Suite are passed (except the pathToInitialRoom method tests (optional)). Export the JUnit report (xml file).
+* Implement the production code (except the _pathToInitialRoom_ method (optional)) and check that all tests on the Test Suite are passed (except the pathToInitialRoom method tests (optional)). Export the JUnit report (xml file). In the methods that you implement remember to change the EMF annotation @Generated to @Generated NOT. Otherwise they will be removed if you regenerate the model code.
 * Create screenshots of the Control Flow Graphs of all the production code implemented in previous point. (Using Source Code Visualizer).
 * Create and export an EclEmma report of the coverage of the TestSuite. Discuss the global coverage of instructions, branches, lines and methods of the whole project. Discuss the coverage of a class of your selection relating it to the Control Flow Graphs. 
