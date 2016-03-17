@@ -15,8 +15,8 @@ Analyze the coverage of the tests with EclEmma
 If bugs are found through your tests, try to localize them and suggest a solution
 
 **Frequently asked questions**
-* How can I import JUnit to use @Test etc.? Right click the project and click on Properties. Then, in the Libraries tab click on Add Library... and select JUnit.
+* _How can I import JUnit to use @Test etc.?_ Right click the project and click on Properties. Then, in the Libraries tab click on Add Library... and select JUnit.
 
-* Why Assert.assertEquals(double expected, double actual) is deprecated? Use assertEquals(double expected, double actual, double delta) instead. A delta of 0.0 means that they must be exactly the same. If you put 0.0001 then you are allowing a margin of error.
+* _Why Assert.assertEquals(double expected, double actual) is deprecated?_ Use assertEquals(double expected, double actual, double delta) instead. A delta of 0.0 means that they must be exactly the same. If you put 0.0001 then you are allowing a margin of error.
 
-* Is it possible to automatically test it if the method requires user input? Yes, search how to simulate user input in java. It is very few lines of code.
+* _Is it possible to automatically test it if the method requires user input?_ Yes, search how to simulate user input in java. It is very few lines of code.
