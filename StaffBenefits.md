@@ -2,7 +2,11 @@ The StaffBenefits subsystem is a new feature for the Enterprise Resource Plannin
 
 Tooling: Install them: Eclipse menu -> Help -> Eclipse Marketplace
 * Control Flow Graphs: Sourcecode Visualizer 4.3.3
-* Coverage: EclEmma Java Code Coverage 2.2.1
+* Coverage: EclEmma Java Code Coverage 2.2.1, 
+
+Alternatively, they can be installed through the marketplace by droping the Install button inside the running Eclipse
+* https://marketplace.eclipse.org/content/sourcecode-visualizer
+* https://marketplace.eclipse.org/content/eclemma-java-code-coverage
 
 Create a Test suite and analyze the coverage
 
