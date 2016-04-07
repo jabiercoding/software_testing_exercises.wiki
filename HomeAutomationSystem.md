@@ -1,5 +1,9 @@
 Open house.ecorediag in the model folder. This is the design of our system.
 
+
+***
+
+
 A House consists of Rooms. Rooms can be connected to other rooms. Each room can have several External Doors and several Windows that can be opened or closed. A presence sensor will tell us if there is some person in the house. A temperature sensor will tell us the external temperature in Celsius as an integer value. A room could have one or more heaters. A house could have several automatic cleaning robots. 
 
 **closeWindows**: Each room has a physical button that calls the _closeWindows_ method that will close all the windows of the room.
@@ -20,8 +24,16 @@ A House consists of Rooms. Rooms can be connected to other rooms. Each room can 
 
 **feed**: A room could have one automatic cat feeder. The CatFeeder must have a _feed_ method and a tankItems counter. The idea is to use it remotely with the phone. This method, if the tank is empty returns -1, if everything was ok returns 0 and decrease the tankItems counter, if the feed method was already called less than 3 seconds ago then returns -2. This third case is to avoid several calls by mistake that could overfeed the cat.
 
-To generate automatically the skeleton of the code, open house.genmodel, right click House -> Generate Model Code. This will create the interfaces and in the .impl package we will have the implementations. However, as we can see, the methods that we want to test will have a TODO comment. There is also a Factory to create instances of the house related classes.
+***
 
+To generate automatically the skeleton of the code, open house.genmodel, right click House -> Generate Model Code. This will create the interfaces and in the .impl package we will have the implementations. However, as we can see, the methods that we want to test will have a TODO comment. There is also a Factory to create instances of the house related classes. This is an example of creating a house and adding a room to it.
+
+    House house = HouseFactory.eINSTANCE.createHouse();
+    Room room = HouseFactory.eINSTANCE.createRoom();
+    house.getRooms().add(room);
+
+
+### Exercises
 * Prioritize the Unit tests using a Risk Priority Table for all the requirements. Justify each row and discuss the ranking. The columns are: Feature (name), Occurrence Likelihood (1 to 3 which is Low to High), Failure Consequence, Priority (L x C)
 
 * Create Unit tests for all the requirements and create a TestSuite. Justify the design decisions of the Tests.
