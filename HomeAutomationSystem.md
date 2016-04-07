@@ -3,7 +3,8 @@ Open house.ecorediag in the model folder. This is the design of our system.
 A House consists of Rooms. Rooms can be connected to other rooms. Each room can have several External Doors and several Windows that can be opened or closed. A presence sensor will tell us if there is some person in the house. A temperature sensor will tell us the external temperature in Celsius as an integer value. A room could have one or more heaters. A house could have several automatic cleaning robots. 
 
 **closeWindows**: Each room has a physical button that calls the _closeWindows_ method that will close all the windows of the room.
-The home automation system triggers an event when the presence sensor changes from true to false. In this event called _presenceGoOutsideEvent_ we must switch off the lights of all the rooms.
+
+**presenceGoOutsideEvent**: The home automation system triggers an event when the presence sensor changes from true to false. In this event called _presenceGoOutsideEvent_ we must switch off the lights of all the rooms.
 
 **globalOpen**: The house must have a _globalOpen_ method that will open all the doors and windows of the house. It will return true once it was executed successfully. This method is normally called in case of emergency so for safety reasons the timeout to finish the operation is 2 seconds.
 
