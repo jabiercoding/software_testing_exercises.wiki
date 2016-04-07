@@ -4,6 +4,8 @@
 
 [Download Eclipse Kepler Modeling](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2)
 
+Click on each of the exercises for a complete description, instructions and frequently asked questions
+
 ### [JUnit 4 Example](JUnitExample) 
 Let's see how a **JUnit 4** looks like. We have a Utils class with some methods that are tested. (1 hour)
 
