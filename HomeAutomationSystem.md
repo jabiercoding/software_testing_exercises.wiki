@@ -8,7 +8,7 @@ A House consists of Rooms. Rooms can be connected to other rooms. Each room can 
 
 **closeWindows**: Each room has a physical button that calls the _closeWindows_ method that will close all the windows of the room.
 
-**presenceGoOutsideEvent**: The home automation system triggers an event when the presence sensor changes from true to false. In this event called _presenceGoOutsideEvent_ we must switch off the lights of all the rooms.
+**presenceGoOutsideEvent**: The method must switch off the lights of all the rooms.
 
 **globalOpen**: The house must have a _globalOpen_ method that will open all the doors and windows of the house. It will return true once it was executed successfully. This method is normally called in case of emergency so for safety reasons the timeout to finish the operation is 2 seconds.
 
@@ -44,3 +44,5 @@ To generate automatically the skeleton of the code, open house.genmodel, right c
 
 **Frequently asked questions**
 * _In the design, the return type of the methods are not specified (void)..._ You can change it in the generated interface and impl. Do not forget to add NOT in @Generated NOT to avoid losing these changes if you re-generate the model code (through the house.genmodel). As alternative, you can change the properties of the method in the design diagram and select the correct EType attribute.
+
+* _In the design, some elements are missing..._ Add temperature attribute (int) in the Heater, and add presenceSensor (boolean) in the House.
