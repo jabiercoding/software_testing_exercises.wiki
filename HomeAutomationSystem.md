@@ -42,7 +42,7 @@ To generate automatically the skeleton of the code, open house.genmodel, right c
 * Create screenshots of the Control Flow Graphs of all the production code implemented in previous point. (Using Source Code Visualizer).
 * Create and export an EclEmma report of the coverage of the TestSuite. Discuss the global coverage of instructions, branches, lines and methods of the whole project. Discuss the coverage of a class of your selection relating it to the Control Flow Graphs. 
 
-**Frequently asked questions**
+**Important notes**
 * _In the design, the return type of the methods are not specified (void)..._ You can change it in the generated interface and impl. Do not forget to add NOT in @Generated NOT to avoid losing these changes if you re-generate the model code (through the house.genmodel). As alternative, you can change the properties of the method in the design diagram and select the correct EType attribute.
 
 * _In the design, some elements are missing..._ Add temperature attribute (int) in the Heater, and add presenceSensor (boolean) in the House.
