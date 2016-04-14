@@ -22,7 +22,7 @@ A House consists of Rooms. Rooms can be connected to other rooms. Each room can 
 
 **pathToInitialRoom**: The cleaning robot must have a _pathToInitialRoom_ method that returns the path that the robot is going to follow to go to the first room of the house (the first room of the house is the first Room in the rooms list of the house). A Robot cannot go outside the house nor break the walls so it will return null if the initial room cannot be reached. The method must return the shortest possible path.
 
-**feed**: A room could have one automatic cat feeder. The CatFeeder must have a _feed_ method and a tankItems counter. The idea is to use it remotely with the phone. This method, if the tank is empty returns -1, if everything was ok returns 0 and decrease the tankItems counter, if the feed method was already called less than 3 seconds ago then returns -2. This third case is to avoid several calls by mistake that could overfeed the cat.
+**feed**: A room could have one automatic cat feeder. The CatFeeder must have a _feed_ method and a tankItems counter. This method, if the tank is empty returns -1, if everything was ok returns 0 and decrease the tankItems counter, if the feed method was already called less than 3 seconds ago then returns -2. This third case is to avoid several calls by mistake that could overfeed the cat.
 
 ***
 
